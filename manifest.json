@@ -1,9 +1,18 @@
 
 {
-  "id": "nuvio.streampack",
   "name": "Nuvio StreamPack",
+  "description": "Personal streaming provider collection",
   "version": "1.0.0",
-  "description": "Public and authorized streaming providers",
-  "author": "YourName",
-  "entry": "providers/streammerge.js"
+  "author": "StreamPack",
+  "scrapers": [
+    {
+      "id": "streammerge",
+      "name": "CVN-StreamMerge",
+      "filename": "providers/streammerge.js",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["tr"],
+      "version": "1.0.0",
+      "enabled": true
+    }
+  ]
 }
