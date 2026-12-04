@@ -1,13 +1,8 @@
 
-export default {
-  id: "streammerge",
-  name: "StreamMerge",
-  version: "1.0.0",
+function getStreams(tmdbId, mediaType, season, episode) {
+  console.log("[StreamPack] Provider started");
 
-  async search(query) {
-    return {
-      results: [],
-      message: "Provider initialized successfully"
-    };
-  }
-};
+  return Promise.resolve([]);
+}
+
+module.exports = { getStreams };
