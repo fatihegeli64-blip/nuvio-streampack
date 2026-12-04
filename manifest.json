@@ -1,0 +1,9 @@
+
+{
+  "id": "nuvio.streampack",
+  "name": "Nuvio StreamPack",
+  "version": "1.0.0",
+  "description": "Public and authorized streaming providers",
+  "author": "YourName",
+  "entry": "providers/streammerge.js"
+}
