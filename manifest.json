@@ -1,26 +1,21 @@
 
 {
-  "name": "Nuvio StreamPack",
-  "description": "Personal streaming provider collection",
-  "version": "1.0.0",
-  "author": "StreamPack",
   "scrapers": [
-{
-  "id": "internetarchive",
-  "name": "CVN-InternetArchive",
-  "filename": "providers/internetarchive.js",
-  "supportedTypes": ["movie", "tv"],
-  "contentLanguage": ["en"],
-  "version": "1.0.0",
-  "enabled": true
-}
-
     {
       "id": "streammerge",
-      "name": "CVN-StreamMerge",
+      "name": "CVN-StreamMerge TR",
       "filename": "providers/streammerge.js",
       "supportedTypes": ["movie", "tv"],
       "contentLanguage": ["tr"],
+      "version": "1.0.0",
+      "enabled": true
+    },
+    {
+      "id": "internetarchive",
+      "name": "CVN-InternetArchive",
+      "filename": "providers/internetarchive.js",
+      "supportedTypes": ["movie", "tv"],
+      "contentLanguage": ["en"],
       "version": "1.0.0",
       "enabled": true
     }
